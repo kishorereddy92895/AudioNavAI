@@ -1,0 +1,15 @@
+model:
+  size: 64
+  channels: 32
+  pretrained: false
+train:
+  batch: 2
+  epochs: 1
+  workers: 0
+  warmup: 0
+  patience: 2
+  seeds: [0]
+data:
+  augment: false
+inference:
+  score_threshold: 0.15

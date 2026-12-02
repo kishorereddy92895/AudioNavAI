@@ -1,0 +1,13 @@
+{
+  "device": "cpu",
+  "input_size": 64,
+  "model_params": 10185204,
+  "batch": 1,
+  "warmup": 2,
+  "repeats": 4,
+  "network_only_fps": 53.4121090725967,
+  "network_latency_ms_mean": 18.722346250001465,
+  "network_latency_ms_p95": 19.79609679999612,
+  "peak_cuda_memory_bytes": null,
+  "scope": "model forward only; excludes preprocessing, tracking, audio and disk I/O"
+}

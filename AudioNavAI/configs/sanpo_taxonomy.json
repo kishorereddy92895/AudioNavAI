@@ -1,0 +1,10 @@
+{
+  "source": "SANPO 31-category taxonomy (unlabeled plus 30 classes); mapping choices documented in docs/DATA.md",
+  "semantic_channel": null,
+  "instance_channel": null,
+  "accessibility": {"0":255,"1":5,"2":4,"3":0,"4":5,"5":0,"6":0,"7":5,"8":5,"9":5,"10":5,"11":5,"12":2,"13":2,"14":2,"15":4,"16":5,"17":0,"18":5,"19":5,"20":2,"21":2,"22":2,"23":2,"24":2,"25":2,"26":2,"27":5,"28":2,"29":5,"30":5},
+  "obstacles": {"12":0,"13":4,"14":4,"20":5,"21":1,"22":5,"23":5,"24":3,"25":5,"26":5,"28":5},
+  "hazards": {},
+  "hazard_annotations_exhaustive": false,
+  "intrinsics": {}
+}

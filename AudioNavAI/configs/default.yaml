@@ -1,0 +1,84 @@
+model:
+  size: 256
+  channels: 128
+  pretrained: true
+  modality_dropout: 0.3
+  structural: true
+  structural_weight: 0.65
+  obstacle_classes: 6
+  hazard_classes: 5
+train:
+  batch: 16
+  epochs: 100
+  lr: 0.0001
+  weight_decay: 0.00001
+  warmup: 5
+  patience: 12
+  workers: 4
+  amp: true
+  accumulation: 1
+  seeds: [0, 1, 2, 3, 4]
+  loss_weights: [1, 1, 1, 1.5, 0.5]
+  checkpoint_weights: [0.3, 0.2, 0.3, 0.2]
+data:
+  depth_min: 0.3
+  depth_max: 10.0
+  augment: true
+  flip_prob: 0.5
+  brightness: 0.2
+  noise: 0.02
+  missing_depth: 0.05
+  blur_prob: 0.15
+inference:
+  walk_threshold: 0.5
+  score_threshold: 0.25
+  nms_threshold: 0.5
+  max_boxes: 100
+  track_iou: 0.3
+  track_window: 5
+  track_conf: 0.55
+  track_consistency: 0.6
+  smoothing: 0.5
+  reliability_smoothing: 0.6
+  initial_corridor_weights: [0.30, 0.25, 0.25, 0.20]
+  path_weights: [0.25, 0.20, 0.20, 0.20, 0.15]
+  risk_weights: [0.25, 0.35, 0.30, 0.10]
+  hazard_weights: [1.0, 0.85, 1.0, 1.0, 0.65]
+  eps: 0.001
+  urgency_seconds: 2.0
+  hazard_distance: 3.0
+  heading_max: 45.0
+  reference_depth: 2.0
+  min_width: 0.6
+  ttc_threshold: 2.0
+  collision_threshold: 0.45
+  critical_threshold: 0.6
+  reliability_threshold: 0.55
+  hysteresis_margin: 0.05
+  ttc_margin: 0.5
+  dwell: 0.5
+  critical_override: false
+  temporal_gate: true
+  path_scoring: true
+  calibration: true
+  adaptive_audio: true
+  scheduling: true
+  hysteresis: true
+  rgb_only: false
+  risk_modality_threshold: 0.75
+  complexity_threshold: 0.65
+  complexity_weights: [0.30, 0.30, 0.20, 0.20]
+  load_weights: [0.40, 0.35, 0.25]
+  load_threshold: 0.7
+  load_window: 10.0
+  gap: 1.5
+  similarity: 0.85
+  repeat: 4.0
+  min_rate: 1.0
+  max_rate: 8.0
+  max_audio_distance: 5.0
+  min_amplitude: 0.30
+  max_amplitude: 0.90
+  audio_sample_rate: 22050
+  audio_gain: 0.2
+  cue_duration: 0.65
