@@ -1,4 +1,3 @@
-"""Optional deployment export; no claims of measured Jetson performance."""
 import json, time
 from pathlib import Path
 import numpy as np
