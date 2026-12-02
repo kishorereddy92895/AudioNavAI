@@ -341,5 +341,8 @@ The framework supports the following outputs:
 - Performance comparison plots.
 - Experimental analysis reports.
 
-**Repository:*https://github.com/kishorereddy92895/AudioNavAI
+  
+# Citation
+
+**AudioNavAI (2026).** *A Deep Learning Framework for Safety-Aware Assistive Navigation and Adaptive Audio Guidance for Visually Impaired Users.*
 
