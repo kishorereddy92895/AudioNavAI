@@ -108,8 +108,6 @@ AudioNavAI/
 ├── requirements.txt
 ├── requirements-baselines.txt
 ├── requirements-deploy.txt
-├── CITATION.md
-├── pytest.ini
 └── README.md
 ```
 
