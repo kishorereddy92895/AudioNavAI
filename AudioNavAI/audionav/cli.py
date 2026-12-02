@@ -1,4 +1,3 @@
-"""Single command-line entry point."""
 import argparse,json,sys
 from pathlib import Path
 import torch
