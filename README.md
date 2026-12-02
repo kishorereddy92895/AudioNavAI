@@ -94,10 +94,6 @@ AudioNavAI/
 ├── notebooks/
 │   └── AudioNavAI_Colab.ipynb
 │
-├── scripts/
-│   ├── build_tensorrt.sh
-│   └── fetch_sanpo.sh
-│
 ├── tests/
 │   └── test_core.py
 │
@@ -345,10 +341,5 @@ The framework supports the following outputs:
 - Performance comparison plots.
 - Experimental analysis reports.
 
-**Project:** AudioNavAI
+**Repository:*https://github.com/kishorereddy92895/AudioNavAI
 
-**Repository:* https://github.com/kishorereddy92895/AudioNavAI
-
-**Zenodo DOI:** To be added after repository publication.
-
-**AudioNavAI – Intelligent Perception, Risk Assessment, and Adaptive Audio Guidance for Assistive Navigation.**
