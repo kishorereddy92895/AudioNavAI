@@ -1,4 +1,3 @@
-"""Independent reference preparation helpers. Never use model predictions to create ground truth."""
 from pathlib import Path
 import json, math
 import cv2
