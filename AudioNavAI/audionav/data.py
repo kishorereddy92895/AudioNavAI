@@ -1,4 +1,3 @@
-"""Explicit manifest format prevents guessing calibration, labels or split membership."""
 from pathlib import Path
 import collections, math, random, re, json
 import cv2
