@@ -1,4 +1,3 @@
-"""Annotation-aware metrics. No missing reference is replaced with a prediction."""
 import collections, math
 import numpy as np
 from .common import iou, ACCESS, HAZARDS, OBSTACLES
