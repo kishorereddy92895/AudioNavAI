@@ -1,4 +1,3 @@
-"""Algorithm 3: deterministic offline cue scheduling and actual stereo WAV synthesis."""
 from collections import deque
 from pathlib import Path
 import math, shutil, subprocess, tempfile, wave
