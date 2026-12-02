@@ -1,4 +1,3 @@
-"""Algorithms 1 and 2, Eqs. 20–41. Offline processing only."""
 from dataclasses import dataclass, field
 from collections import deque
 import math
