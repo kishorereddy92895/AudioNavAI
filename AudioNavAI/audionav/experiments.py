@@ -1,4 +1,3 @@
-"""Research experiment orchestration, statistical aggregation and measured plots."""
 from pathlib import Path
 import copy, json, itertools, math
 import numpy as np
