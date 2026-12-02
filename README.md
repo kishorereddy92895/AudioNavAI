@@ -1,12 +1,5 @@
+
 # AudioNavAI
-
-### A Deep Learning Framework for Safety-Aware Assistive Navigation and Adaptive Audio Guidance for Visually Impaired Users
-
-[![Python](https://img.shields.io/badge/Python-3.10+-blue.svg)](https://www.python.org/)
-[![PyTorch](https://img.shields.io/badge/PyTorch-Deep%20Learning-orange.svg)](https://pytorch.org/)
-[![Platform](https://img.shields.io/badge/Platform-Windows%20%7C%20Linux%20%7C%20Colab-lightgrey.svg)](https://github.com/)
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.XXXXXXX.svg)](https://doi.org/10.5281/zenodo.XXXXXXX)
-
 ## Overview
 
 AudioNavAI is a deep learning framework designed to support safe and accessible navigation for visually impaired users. It integrates RGB-depth perception, accessibility-aware scene understanding, surface-hazard detection, temporal reliability analysis, and unified risk estimation to identify suitable walking corridors.
@@ -64,18 +57,12 @@ AudioNavAI supports the following datasets:
 
 ### 1. SANPO Dataset
 
-SANPO provides scene understanding, accessibility, RGB, depth, and semantic information for navigation-related tasks.
-
 - Official Repository: https://github.com/google-research-datasets/sanpo_dataset
 - Dataset Information: https://google-research-datasets.github.io/sanpo_dataset/
 
 ### 2. SurDis Dataset
 
 SurDis provides surface discontinuity information for navigation assistance, including stereo images, depth maps, and annotations.
-
-- Official Repository: https://github.com/kuanyewleong/surdis
-
-**Note:** Download datasets from their respective official sources. Dataset files are not included in this repository.
 
 ## Project Structure
 
