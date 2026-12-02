@@ -91,12 +91,6 @@ AudioNavAI/
 │   ├── fixed_voice.json
 │   └── sanpo_taxonomy.json
 │
-├── docs/
-│   ├── DATA.md
-│   ├── BASELINES.md
-│   ├── IMPLEMENTATION_NOTES.md
-│   └── VERIFICATION.md
-│
 ├── notebooks/
 │   └── AudioNavAI_Colab.ipynb
 │
