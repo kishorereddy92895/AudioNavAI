@@ -1,4 +1,3 @@
-"""Sections 4.3–4.4: EfficientNet-B2 / narrow ResNet18 / gated FPN / FCOS heads."""
 import math
 import torch
 from torch import nn
