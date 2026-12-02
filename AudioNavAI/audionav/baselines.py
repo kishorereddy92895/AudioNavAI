@@ -1,6 +1,3 @@
-"""Optional actual Transformer baselines; common prediction interface for other published models.
-Published checkpoints are NOT claimed to be reproduced by a look-alike model.
-"""
 from pathlib import Path
 import json, copy
 import numpy as np
