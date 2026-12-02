@@ -1,4 +1,4 @@
-
+[![DOI](https://zenodo.org/badge/github/1480583195.svg)](https://doi.org/10.5281/zenodo.24749438)
 # AudioNavAI
 ## Overview
 
