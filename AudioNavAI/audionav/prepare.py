@@ -1,4 +1,3 @@
-"""Official dataset adapters; no dataset redistribution."""
 import json, re, random, collections, subprocess
 from pathlib import Path
 import cv2
