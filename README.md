@@ -124,7 +124,7 @@ AudioNavAI/
 ### Step 1: Clone the Repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/AudioNavAI.git
+git clone https://github.com/kishorereddy92895/AudioNavAI
 ```
 
 ### Step 2: Navigate to the Project
@@ -164,8 +164,6 @@ Then install the project requirements:
 ```bash
 pip install -r requirements.txt
 ```
-
-For speech synthesis on Debian/Ubuntu or Google Colab:
 
 ```bash
 sudo apt-get install espeak-ng
@@ -325,7 +323,7 @@ Upload the project ZIP, configure the required dataset paths, install the depend
 | `audio.py` | Adaptive audio generation, stereo guidance, and speech scheduling |
 | `engine.py` | Model training and checkpoint management |
 | `metrics.py` | Model evaluation and performance metrics |
-| `experiments.py` | Experimental analysis, ablation, robustness, and statistical evaluation |
+| `experiments.py` | Experimental analysis, ablation, robustness, and  evaluation |
 | `baselines.py` | Baseline model integrations |
 | `export.py` | Model export and deployment utilities |
 | `prepare.py` | Dataset preparation and conversion |
@@ -347,30 +345,10 @@ The framework supports the following outputs:
 - Performance comparison plots.
 - Experimental analysis reports.
 
-## Citation
-
-If you use AudioNavAI in your work, please cite the project using its verified publication and repository details.
-
 **Project:** AudioNavAI
 
-**Repository:** https://github.com/YOUR_USERNAME/AudioNavAI
+**Repository:* https://github.com/kishorereddy92895/AudioNavAI
 
 **Zenodo DOI:** To be added after repository publication.
-
-For dataset and architecture references, consult `CITATION.md`.
-
-## License
-
-The project owner should select and include an appropriate open-source license before distributing the repository. Dataset and third-party dependency licenses remain subject to their original terms.
-
-## Acknowledgements
-
-We acknowledge the researchers and developers responsible for the SANPO and SurDis datasets, PyTorch, EfficientNet, ResNet, FCOS, and the other open-source technologies used in this framework.
-
-## Contact
-
-For questions, collaboration, and technical discussions, please use the GitHub repository's Issues section.
-
----
 
 **AudioNavAI – Intelligent Perception, Risk Assessment, and Adaptive Audio Guidance for Assistive Navigation.**
