@@ -1,4 +1,3 @@
-"""Training, validation, held-out inference and experiment provenance."""
 import copy, json, math, time, hashlib, platform, warnings
 from pathlib import Path
 import numpy as np
